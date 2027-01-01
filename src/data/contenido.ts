@@ -32,7 +32,7 @@ export interface Trabajo {
   cargo: string;
   periodo: string;
   resumen: string;
-  productos?: { nombre: string; sitio: string; texto: string }[];
+  productos?: { nombre: string; texto: string }[];
   puntos: string[];
   tecnologias: string[];
 }
@@ -50,13 +50,11 @@ export const experiencia: Trabajo[] = [
     productos: [
       {
         nombre: "Broker Center",
-        sitio: "https://ventas.capitalizarme.com/",
         texto:
           "La plataforma con la que los brokers asesoran a sus clientes. Mejoro cómo encuentran, comparan y cotizan proyectos: buscador, filtros, mapa, listas, cotizador y solicitud de visitas.",
       },
       {
         nombre: "Seller Center",
-        sitio: "https://seller.capitalizarme.com/",
         texto:
           "El panel donde las inmobiliarias administran su oferta. Les doy más autonomía y control sobre lo que publican: proyectos, unidades, carga masiva de stock, fechas de entrega y condiciones comerciales.",
       },
