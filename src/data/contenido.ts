@@ -69,7 +69,7 @@ export const experiencia: Trabajo[] = [
     cargo: "Ingeniero Full Stack",
     periodo: "Jul. 2025 – Sept. 2026",
     resumen:
-      "Importadora que vende sus propias marcas en distintos marketplaces. Desarrollé y mejoré los sistemas internos que sostienen su operación 24/7, en cinco ejes principales:",
+      "Importadora que vende sus propias marcas en distintos marketplaces. Desarrollé y mejoré los sistemas internos que sostienen su operación 24/7. Diseñé cada módulo y panel para que los usuarios pudieran gestionar, auditar y corregir errores con total independencia, lo que redujo la carga de informática y dejó más tiempo para desarrollar.",
     puntos: [
       {
         eje: "ERP interno",
@@ -94,7 +94,7 @@ export const experiencia: Trabajo[] = [
       {
         eje: "Continuidad operacional",
         texto:
-          "Corregí errores de raíz y llevé a las propias aplicaciones tareas que antes requerían un ticket a informática, para que los usuarios pudieran resolverlas por su cuenta. También mejoré la infraestructura en AWS y los pipelines de despliegue.",
+          "Corregí errores de raíz y reemplacé tareas que antes requerían un ticket por herramientas dentro de las propias aplicaciones. También mejoré la infraestructura en AWS y los pipelines de despliegue.",
       },
     ],
     tecnologias: ["Python", "Django", "Celery", "Redis", "PostgreSQL", "Angular", "TypeScript", "AWS", "Docker", "GitLab CI/CD"],
