@@ -3,10 +3,12 @@ import { Image } from "astro:assets";
 import "@fontsource-variable/instrument-sans";
 import "../styles/global.css";
 import Trabajo from "../components/Trabajo.astro";
+import VideoYoutube from "../components/VideoYoutube.astro";
 import Estudios from "../components/Estudios.astro";
 import { perfil, experiencia, capas, ia, educacion, certificaciones } from "../data/contenido";
 import luis from "../images/luis.jpg";
 import iglesia from "../images/iglesia.jpg";
+import mixTheForgotten from "../images/mix-the-forgotten.jpg";
 import arsis from "../images/arsis.png";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
@@ -105,37 +107,52 @@ const sitio = new URL("/", Astro.site).href;
             </div>
           </article>
 
-          <article class="proyecto">
-            <div class="proyecto__imagen">
-              <video src={`${base}assets/herramienta-unity.mp4`} poster={`${base}assets/herramienta-unity.jpg`} width="1280" height="720" aria-label="Demostración de la herramienta en el editor de Unity" autoplay muted loop playsinline></video>
+          <article class="proyecto proyecto--doble">
+            <div class="proyecto__medios">
+              <figure>
+                <div class="proyecto__imagen">
+                  <video src={`${base}assets/herramienta-unity.mp4`} poster={`${base}assets/herramienta-unity.jpg`} width="1280" height="720" aria-label="Demostración de la herramienta en el editor de Unity" autoplay muted loop playsinline></video>
+                </div>
+                <figcaption>La herramienta en el editor de Unity</figcaption>
+              </figure>
+              <figure>
+                <div class="proyecto__imagen">
+                  <VideoYoutube id="hKMaElN3mQY" titulo="Tráiler de Mix the Forgotten" portada={mixTheForgotten} />
+                </div>
+                <figcaption>Tráiler de <cite>Mix the Forgotten</cite></figcaption>
+              </figure>
             </div>
-            <h3>Herramientas para Unity</h3>
-            <p>
-              Mi memoria de título: extensiones del editor que aceleran la creación de objetos, assets y niveles en videojuegos de
-              tipo crafting. Se usaron en el desarrollo de <cite>Mix the Forgotten</cite>, de Abstract Digital.
-            </p>
-            <p class="tecnologias">Unity, C#, Editor Scripting</p>
-            <p class="proyecto__enlaces">
-              <a class="enlace" href={`${base}assets/memoria.pdf`} target="_blank">Leer la memoria</a>
-              <a class="enlace" href={`${base}assets/presentacion_defensa.pdf`} target="_blank">Ver la presentación</a>
-              <a class="enlace" href="https://store.steampowered.com/app/2373720/Mix_the_Forgotten/" target="_blank" rel="noreferrer">Ver el juego en Steam</a>
-            </p>
+            <div class="proyecto__texto">
+              <h3>Herramientas para Unity</h3>
+              <p>
+                Mi memoria de título: extensiones del editor que aceleran la creación de objetos, assets y niveles en videojuegos
+                de tipo crafting. Se usaron en el desarrollo de <cite>Mix the Forgotten</cite>, de Abstract Digital.
+              </p>
+              <p class="tecnologias">Unity, C#, Editor Scripting</p>
+              <p class="proyecto__enlaces">
+                <a class="enlace" href={`${base}assets/memoria.pdf`} target="_blank">Leer la memoria</a>
+                <a class="enlace" href={`${base}assets/presentacion_defensa.pdf`} target="_blank">Ver la presentación</a>
+                <a class="enlace" href="https://store.steampowered.com/app/2373720/Mix_the_Forgotten/" target="_blank" rel="noreferrer">Ver el juego en Steam</a>
+              </p>
+            </div>
           </article>
 
-          <article class="proyecto">
+          <article class="proyecto proyecto--compacto">
             <div class="proyecto__imagen proyecto__imagen--logo">
               <Image src={arsis} alt="Logo de Arsis" width={480} />
             </div>
-            <h3>Arsis</h3>
-            <p>
-              Simulación de realidad virtual para entrenar habilidades comunicacionales conversando con personajes por voz.
-              Presentada en la Feria de Software USM 2022.
-            </p>
-            <p class="tecnologias">Unity, C#, IBM Watson, Firebase, Blender</p>
-            <p class="proyecto__enlaces">
-              <a class="enlace" href="https://youtu.be/ALqF5YK3CpU" target="_blank" rel="noreferrer">Ver el video</a>
-              <a class="enlace" href="https://arsis.feriadesoftware.cl/index.html" target="_blank" rel="noreferrer">Ver el sitio</a>
-            </p>
+            <div>
+              <h3>Arsis</h3>
+              <p>
+                Simulación de realidad virtual para entrenar habilidades comunicacionales conversando con personajes por voz.
+                Presentada en la Feria de Software USM 2022.
+              </p>
+              <p class="tecnologias">Unity, C#, IBM Watson, Firebase, Blender</p>
+              <p class="proyecto__enlaces">
+                <a class="enlace" href="https://youtu.be/ALqF5YK3CpU" target="_blank" rel="noreferrer">Ver el video</a>
+                <a class="enlace" href="https://arsis.feriadesoftware.cl/index.html" target="_blank" rel="noreferrer">Ver el sitio</a>
+              </p>
+            </div>
           </article>
         </div>
       </section>
