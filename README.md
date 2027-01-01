@@ -2,7 +2,7 @@
 
 Sitio estático hecho con [Astro](https://astro.build): <https://luiscorrales.netlify.app>
 
-- `src/data/contenido.ts`: textos y enlaces de perfil, experiencia, tecnologías, IA y educación.
+- `src/data/contenido.ts`: textos y enlaces de perfil, forma de trabajo, experiencia, tecnologías, IA y educación.
 - `src/pages/index.astro`: estructura de la página y proyectos.
 - `src/styles/global.css`: colores, tipografía y diseño.
 - `public/assets/`: CV y documentos.

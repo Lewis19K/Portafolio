@@ -23,6 +23,15 @@ export const perfil = {
   cv: "assets/CV.pdf",
 };
 
+export const enfoque = {
+  intro:
+    "Antes de escribir código, analizo el problema completo: a quién afecta, qué parte del negocio toca y qué se necesita resolver de verdad.",
+  detalle: [
+    "Evalúo las alternativas desde la arquitectura: dónde debe vivir cada regla, qué sistemas se ven afectados, cómo se comportará al crecer y cuánto costará mantenerlo. Entre dos opciones que resuelven bien el problema, elijo la más simple.",
+    "También anticipo lo que puede salir mal: casos borde, datos existentes, compatibilidad, seguridad, rendimiento y orden de despliegue. Así, cada cambio llega a producción pensado y probado.",
+  ],
+};
+
 export interface Trabajo {
   empresa: string;
   sitio?: string;
