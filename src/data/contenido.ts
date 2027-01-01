@@ -107,8 +107,24 @@ export const experiencia: Trabajo[] = [
     cargo: "Software Developer Intern",
     periodo: "Ene. 2023 – Mar. 2023",
     resumen:
-      "Herramientas internas y scripts de automatización en Unity para agilizar la creación de assets, en un equipo con Scrum y Kanban.",
-    puntos: [],
+      "Empresa chilena de desarrollo de software, creadora del videojuego Mix the Forgotten. Desarrollé tres extensiones del editor de Unity para que su equipo diseñara contenido de forma visual, más rápido y con menos errores:",
+    puntos: [
+      {
+        eje: "Importación de assets gráficos",
+        texto:
+          "Integra modelos 3D al sistema de crafteo del juego: ajusta su escala, posición y propiedades, y genera el prefab listo para usar, evitando inconsistencias.",
+      },
+      {
+        eje: "Diseño de niveles",
+        texto:
+          "Permite diseñar el terreno sobre una grilla, agregar elementos del juego y guardar los niveles para reutilizarlos.",
+      },
+      {
+        eje: "Creación de objetos y recetas",
+        texto:
+          "Permite armar visualmente la receta de un objeto, por ejemplo un martillo, eligiendo sus ingredientes y su orden. A partir de ese diseño genera automáticamente la receta y el prefab, que el equipo luego personaliza.",
+      },
+    ],
     tecnologias: ["Unity", "C#", "Editor Scripting", "GitLab"],
   },
   {
