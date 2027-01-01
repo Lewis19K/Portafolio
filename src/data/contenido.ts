@@ -7,7 +7,6 @@ export const perfil = {
   intro:
     "Soy Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María. Hoy trabajo en Capitalizarme, en una plataforma inmobiliaria compuesta por varios servicios, principalmente con Python, Django, React y Next.js.",
   lugar: "Santiago, Chile",
-  correo: "luis.corrales@sansano.usm.cl",
   linkedin: "https://www.linkedin.com/in/luiscorralesp/",
   github: "https://github.com/Lewis19K",
   cv: "assets/CV.pdf",

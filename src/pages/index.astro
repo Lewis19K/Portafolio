@@ -53,7 +53,6 @@ const sitio = new URL("/", Astro.site).href;
           <a href="#experiencia">Experiencia</a>
           <a href="#proyectos">Proyectos</a>
           <a href="#tecnologias">Tecnologías</a>
-          <a href="#contacto">Contacto</a>
         </nav>
         <button class="tema" type="button" aria-label="Cambiar entre modo claro y oscuro">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
@@ -71,7 +70,8 @@ const sitio = new URL("/", Astro.site).href;
           <p class="portada__intro">{perfil.intro}</p>
           <div class="acciones">
             <a class="boton" href={`${base}${perfil.cv}`} target="_blank">Ver currículum</a>
-            <a class="enlace" href={`mailto:${perfil.correo}`}>Escríbeme</a>
+            <a class="enlace" href={perfil.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="enlace" href={perfil.github} target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </div>
         <figure class="portada__foto">
@@ -112,12 +112,13 @@ const sitio = new URL("/", Astro.site).href;
             <h3>Herramientas para Unity</h3>
             <p>
               Mi memoria de título: extensiones del editor que aceleran la creación de objetos, assets y niveles en videojuegos de
-              tipo crafting.
+              tipo crafting. Se usaron en el desarrollo de <cite>Mix the Forgotten</cite>, de Abstract Digital.
             </p>
             <p class="tecnologias">Unity, C#, Editor Scripting</p>
             <p class="proyecto__enlaces">
               <a class="enlace" href={`${base}assets/memoria.pdf`} target="_blank">Leer la memoria</a>
               <a class="enlace" href={`${base}assets/presentacion_defensa.pdf`} target="_blank">Ver la presentación</a>
+              <a class="enlace" href="https://store.steampowered.com/app/2373720/Mix_the_Forgotten/" target="_blank" rel="noreferrer">Ver el juego en Steam</a>
             </p>
           </article>
 
@@ -178,20 +179,16 @@ const sitio = new URL("/", Astro.site).href;
           <Estudios items={certificaciones} />
         </div>
       </section>
-
-      <section id="contacto" class="ancho seccion contacto">
-        <h2>Conversemos</h2>
-        <p>Si tienes un proyecto o una oportunidad en mente, escríbeme.</p>
-        <a class="contacto__correo" href={`mailto:${perfil.correo}`}>{perfil.correo}</a>
-        <p class="contacto__redes">
-          <a class="enlace" href={perfil.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="enlace" href={perfil.github} target="_blank" rel="noreferrer">GitHub</a>
-          <a class="enlace" href={`${base}${perfil.cv}`} target="_blank">Currículum</a>
-        </p>
-      </section>
     </main>
 
-    <footer class="ancho pie suave">© {new Date().getFullYear()} {perfil.nombre}</footer>
+    <footer class="ancho pie suave">
+      <p>© {new Date().getFullYear()} {perfil.nombre}</p>
+      <p class="pie__enlaces">
+        <a class="enlace" href={perfil.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="enlace" href={perfil.github} target="_blank" rel="noreferrer">GitHub</a>
+        <a class="enlace" href={`${base}${perfil.cv}`} target="_blank">Currículum</a>
+      </p>
+    </footer>
 
     <script>
       const raiz = document.documentElement;
