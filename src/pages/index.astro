@@ -5,7 +5,7 @@ import "../styles/global.css";
 import Trabajo from "../components/Trabajo.astro";
 import VideoYoutube from "../components/VideoYoutube.astro";
 import Estudios from "../components/Estudios.astro";
-import { perfil, experiencia, capas, ia, educacion, certificaciones } from "../data/contenido";
+import { perfil, sobreMi, experiencia, capas, ia, educacion, certificaciones } from "../data/contenido";
 import luis from "../images/luis.jpg";
 import iglesia from "../images/iglesia.jpg";
 import mixTheForgotten from "../images/mix-the-forgotten.jpg";
@@ -80,6 +80,14 @@ const sitio = new URL("/", Astro.site).href;
           <Image src={luis} alt="Retrato de Luis Corrales" widths={[360, 540, 900]} sizes="(max-width: 800px) 60vw, 360px" loading="eager" fetchpriority="high" />
           <figcaption>{perfil.rol}<br /><span class="suave">{perfil.lugar}</span></figcaption>
         </figure>
+      </section>
+
+      <section id="sobre-mi" class="ancho seccion sobre-mi">
+        <h2>Sobre mí</h2>
+        <div>
+          <p class="sobre-mi__intro">{sobreMi.intro}</p>
+          <p>{sobreMi.detalle}</p>
+        </div>
       </section>
 
       <section id="experiencia" class="ancho seccion">

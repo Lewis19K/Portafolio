@@ -16,11 +16,17 @@ export const perfil = {
   rol: "Desarrollador Full Stack",
   titular: "Desarrollo plataformas web de punta\u00a0a\u00a0punta, del modelo de datos a la interfaz.",
   intro:
-    "Soy Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María. Hoy trabajo en Capitalizarme, en una plataforma inmobiliaria compuesta por varios servicios, principalmente con Python, Django, React y Next.js.",
+    "Soy Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María. Hoy trabajo en Capitalizarme, un marketplace que busca democratizar la inversión inmobiliaria, donde mejoro las plataformas que usan brokers e inmobiliarias con Python, Django, React y Next.js.",
   lugar: "Santiago, Chile",
   linkedin: "https://www.linkedin.com/in/luiscorralesp/",
   github: "https://github.com/Lewis19K",
   cv: "assets/CV.pdf",
+};
+
+export const sobreMi = {
+  intro: "Soy analítico, autodidacta y orientado al detalle. Me gusta entender bien un problema antes de resolverlo.",
+  detalle:
+    "Al desarrollar, pienso en el negocio, en las personas que usarán la solución y en la arquitectura que la sostiene. Evalúo alternativas, anticipo riesgos y busco la opción más simple que funcione bien a largo plazo. Me mantengo aprendiendo por iniciativa propia y llevo lo que aprendo a mi trabajo.",
 };
 
 export interface Trabajo {
@@ -45,15 +51,14 @@ export const experiencia: Trabajo[] = [
     cargo: "Desarrollador Full Stack",
     periodo: "Sept. 2026 – hoy",
     resumen:
-      "Plataforma inmobiliaria (proptech) que conecta inmobiliarias, brokers e inversionistas, sobre una arquitectura de servicios: API central, CMS, portales web y funciones serverless.",
+      "Marketplace que busca democratizar la inversión inmobiliaria, conectando a inversionistas, inmobiliarias y brokers. Desarrollo y mejoro los sistemas con los que trabajan cada día.",
     puntos: [
-      "Diseño e implementación de funcionalidades completas, desde el modelo de datos y las APIs REST en Django hasta las interfaces en Next.js: cotizador, condiciones de pago, solicitud de visitas y avance de obra.",
-      "Integración entre servicios mediante eventos con RabbitMQ y AWS Lambda, cuidando la compatibilidad de los contratos y el orden de despliegue.",
-      "Optimización de consultas, índices en PostgreSQL y caché en Redis, además de la indexación del buscador de proyectos en Typesense.",
-      "Mejora de la experiencia de uso en los portales de brokers e inmobiliarias: listados, filtros, accesibilidad y diseño adaptable a móvil.",
-      "Trabajo con Kanban, revisión de código, pruebas automatizadas e integración continua, junto a operaciones, producto y diseño.",
+      "Desarrollo nuevas funcionalidades de punta a punta: modelo de datos y APIs REST en Django, e interfaces en React y Next.js.",
+      "Integro los distintos sistemas de la plataforma mediante APIs y eventos, para que la información sea consistente en todo el proceso de venta.",
+      "Mantengo y mejoro los sistemas existentes: optimizo consultas, caché y búsquedas, y resuelvo problemas en producción para que sean rápidos y confiables.",
+      "Trabajo junto a operaciones, producto y diseño para que cada mejora resuelva un problema real del negocio, con revisión de código, pruebas automatizadas e integración continua.",
     ],
-    tecnologias: ["Python", "Django", "PostgreSQL", "Redis", "RabbitMQ", "Typesense", "Next.js", "React", "TypeScript", "AWS Lambda"],
+    tecnologias: ["Python", "Django", "Next.js", "React", "TypeScript", "PostgreSQL", "Redis", "RabbitMQ", "Typesense", "AWS"],
   },
   {
     empresa: "Asiamerica",
