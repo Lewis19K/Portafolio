@@ -84,7 +84,7 @@ export const experiencia: Trabajo[] = [
       {
         eje: "Control antifraude",
         texto:
-          "Diseñé y desarrollé el sistema completo, a partir de un rediseño de la arquitectura de pedidos y despacho. Detecta compras sospechosas según criterios gestionados por gerencia, identifica compradores de riesgo e incluye un panel de aprobación.",
+          "Gerencia me confió resolver una necesidad crítica: dar control y trazabilidad a los pedidos y su despacho. Rediseñé la arquitectura del proceso para cerrar brechas de seguridad y desarrollé el sistema completo, con detección de operaciones sospechosas según criterios de gerencia y un panel de aprobación.",
       },
       {
         eje: "Despacho en bodega",
