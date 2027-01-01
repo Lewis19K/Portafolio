@@ -361,6 +361,10 @@ a {
   position: relative;
   padding-left: 1.25rem;
 }
+.trabajo__puntos strong {
+  display: block;
+  font-weight: 600;
+}
 .trabajo__puntos li::before {
   content: "";
   position: absolute;

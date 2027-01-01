@@ -38,7 +38,8 @@ export interface Trabajo {
   cargo: string;
   periodo: string;
   resumen: string;
-  puntos: string[];
+  // Un punto puede llevar un eje, que se muestra como título.
+  puntos: (string | { eje: string; texto: string })[];
   tecnologias: string[];
 }
 
@@ -68,13 +69,33 @@ export const experiencia: Trabajo[] = [
     cargo: "Ingeniero Full Stack",
     periodo: "Jul. 2025 – Sept. 2026",
     resumen:
-      "Empresa de importación, retail y venta mayorista. Desarrollé los sistemas internos que sostienen su operación 24/7: el ERP y la aplicación de bodega.",
+      "Importadora que vende sus propias marcas en distintos marketplaces. Desarrollé y mejoré los sistemas internos que sostienen su operación 24/7, en cinco ejes principales:",
     puntos: [
-      "Diseñé y desarrollé por completo un sistema antifraude, que comenzó por rediseñar la arquitectura de los pedidos y su despacho. Detecta compras sospechosas según criterios gestionados por gerencia, identifica compradores de riesgo e incluye un panel de aprobación.",
-      "Trabajé en la aplicación que usa el personal de bodega, con paneles para todo el proceso de despacho y herramientas para que los supervisores monitoreen y gestionen el trabajo.",
-      "Integré el ERP con más de 10 APIs de e-commerce y marketplaces para automatizar la sincronización de pedidos y stock.",
-      "Evolucioné el backend, de más de 180 mil líneas de código, hacia un monolito modular con procesamiento asíncrono en Celery y Redis.",
-      "Mejoré la infraestructura en AWS y los pipelines de despliegue, con documentación técnica y revisión de código.",
+      {
+        eje: "ERP interno",
+        texto:
+          "Monolito modular de más de 180 mil líneas que concentra la lógica del negocio. Desarrollé módulos de devoluciones masivas y automáticas, comisiones y gestión de stock, con procesamiento asíncrono en Celery y Redis.",
+      },
+      {
+        eje: "Integración con marketplaces",
+        texto:
+          "Desarrollé integraciones con más de 10 APIs de marketplaces y e-commerce, y mejoré la sincronización de pedidos y stock.",
+      },
+      {
+        eje: "Control antifraude",
+        texto:
+          "Diseñé y desarrollé el sistema completo, a partir de un rediseño de la arquitectura de pedidos y despacho. Detecta compras sospechosas según criterios gestionados por gerencia, identifica compradores de riesgo e incluye un panel de aprobación.",
+      },
+      {
+        eje: "Despacho en bodega",
+        texto:
+          "Trabajé en la aplicación que agiliza los despachos con escaneo de códigos QR y de barras. Permite a los supervisores organizar equipos, paralelizar el trabajo y priorizar los pedidos según su plazo de entrega.",
+      },
+      {
+        eje: "Continuidad operacional",
+        texto:
+          "Corregí errores de raíz y llevé a las propias aplicaciones tareas que antes requerían un ticket a informática, para que los usuarios pudieran resolverlas por su cuenta. También mejoré la infraestructura en AWS y los pipelines de despliegue.",
+      },
     ],
     tecnologias: ["Python", "Django", "Celery", "Redis", "PostgreSQL", "Angular", "TypeScript", "AWS", "Docker", "GitLab CI/CD"],
   },
