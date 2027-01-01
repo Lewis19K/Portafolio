@@ -134,8 +134,23 @@ export const experiencia: Trabajo[] = [
     cargo: "Desarrollador Full Stack",
     periodo: "Mar. 2022 – Dic. 2022",
     resumen:
-      "Simulación de realidad virtual para entrenar habilidades comunicacionales: lógica en Unity, interacción por voz con IBM Watson, datos en Firestore y un dashboard web de métricas.",
-    puntos: [],
+      "Plataforma para entrenar habilidades de comunicación, inspirada en el libro «Cómo ganar amigos e influir sobre las personas» y pensada para psicólogos, coaches, colegios y universidades. Unía una aplicación de realidad virtual con un sitio web de resultados.",
+    puntos: [
+      {
+        eje: "Aplicación de realidad virtual",
+        texto:
+          "Tuve una participación central en el desarrollo de la aplicación en Unity, desde la base del código hasta el diseño de las interfaces. Simulaba conversaciones y situaciones cotidianas, analizaba las respuestas y el lenguaje no verbal, y entregaba un puntaje con retroalimentación para mejorar.",
+      },
+      {
+        eje: "Conversación por voz",
+        texto: "Integré los servicios de IBM Watson para que los personajes pudieran escuchar y responder al usuario.",
+      },
+      {
+        eje: "Datos y dashboard web",
+        texto:
+          "Integré la aplicación con Firestore y la conecté con el sitio web, donde cada persona iniciaba sesión para revisar sus resultados y su retroalimentación.",
+      },
+    ],
     tecnologias: ["Unity", "C#", "IBM Watson", "Firestore", "Angular"],
   },
   {
@@ -146,8 +161,12 @@ export const experiencia: Trabajo[] = [
     cargo: "Practicante de procesos TI",
     periodo: "Ene. 2021 – Abr. 2021",
     resumen:
-      "Levantamiento y modelado de procesos de negocio para la implementación del ERP SAP, y traducción de necesidades de distintas áreas a especificaciones técnicas.",
-    puntos: [],
+      "La empresa se preparaba para adoptar SAP como nuevo ERP y necesitaba documentar sus procesos internos de forma transversal. Participé en ese levantamiento:",
+    puntos: [
+      "Entrevisté a personas de distintas áreas para entender cómo trabajaban y qué necesitaban.",
+      "Analicé y documenté cientos de procesos de negocio a lo largo de toda la empresa, modelados en BPMN con Bizagi.",
+      "Dejé esa documentación como base para el equipo encargado de implementar SAP.",
+    ],
     tecnologias: ["BPMN", "Bizagi Modeler"],
   },
 ];
