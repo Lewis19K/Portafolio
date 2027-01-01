@@ -139,7 +139,7 @@ export const experiencia: Trabajo[] = [
       {
         eje: "Aplicación de realidad virtual",
         texto:
-          "Junto al equipo, tuve un rol central en el desarrollo de la aplicación en Unity, desde la base del código hasta el diseño de las interfaces. Simulaba conversaciones y situaciones cotidianas, analizaba las respuestas y el lenguaje no verbal, y entregaba un puntaje con retroalimentación para mejorar.",
+          "Tuve una participación central en el desarrollo de la aplicación en Unity, desde la base del código hasta el diseño de las interfaces. Simulaba conversaciones y situaciones cotidianas, analizaba las respuestas y el lenguaje no verbal, y entregaba un puntaje con retroalimentación para mejorar.",
       },
       {
         eje: "Conversación por voz",
@@ -164,8 +164,8 @@ export const experiencia: Trabajo[] = [
       "La empresa se preparaba para adoptar SAP como nuevo ERP y necesitaba documentar sus procesos internos de forma transversal. Participé en ese levantamiento:",
     puntos: [
       "Entrevisté a personas de distintas áreas para entender cómo trabajaban y qué necesitaban.",
-      "Analicé los procesos de negocio y los modelé en BPMN con Bizagi.",
-      "Elaboré la documentación que serviría de base al equipo encargado de implementar SAP.",
+      "Analicé y documenté cientos de procesos de negocio, modelados en BPMN con Bizagi.",
+      "Dejé esa documentación como base para el equipo encargado de implementar SAP.",
     ],
     tecnologias: ["BPMN", "Bizagi Modeler"],
   },
