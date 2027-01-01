@@ -20,6 +20,20 @@
   color-scheme: dark;
 }
 
+/* Imágenes con una versión para cada tema. */
+:root[data-tema="oscuro"] .solo-claro,
+:root:not([data-tema="oscuro"]) .solo-oscuro {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema]) .solo-claro {
+    display: none;
+  }
+  :root:not([data-tema]) .solo-oscuro {
+    display: block;
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -280,34 +294,20 @@ a {
   font-variant-numeric: tabular-nums;
 }
 
-/* Fondo blanco también en modo oscuro: los logos están hechos para él. */
 .trabajo__logo {
-  display: grid;
-  place-items: center;
-  width: 8.5rem;
-  height: 4.25rem;
-  margin-top: 0.85rem;
-  padding: 0.6rem 0.85rem;
-  overflow: hidden;
-  border: 1px solid var(--linea);
-  border-radius: var(--radio);
-  background: #fff;
-  transition: border-color 0.15s;
+  display: block;
+  width: fit-content;
+  margin-top: 1rem;
+  transition: opacity 0.15s;
 }
 .trabajo__logo[href]:hover {
-  border-color: var(--acento);
+  opacity: 0.7;
 }
 .trabajo__logo img {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
+  width: 8.5rem;
+  max-height: 3.5rem;
   object-fit: contain;
-}
-.trabajo__logo--completo {
-  padding: 0;
-}
-.trabajo__logo--completo img {
-  object-fit: cover;
+  object-position: left;
 }
 
 .trabajo h3 a {
