@@ -38,7 +38,8 @@ export interface Trabajo {
   cargo: string;
   periodo: string;
   resumen: string;
-  puntos: string[];
+  // Un punto puede llevar un eje, que se muestra como título.
+  puntos: (string | { eje: string; texto: string })[];
   tecnologias: string[];
 }
 
@@ -67,12 +68,34 @@ export const experiencia: Trabajo[] = [
     logoOscuro: logoAsiamericaOscuro,
     cargo: "Ingeniero Full Stack",
     periodo: "Jul. 2025 – Sept. 2026",
-    resumen: "ERP interno de retail, con una base de código de más de 180 mil líneas y operación 24/7.",
+    resumen:
+      "Importadora que vende sus propias marcas en distintos marketplaces. Desarrollé y mejoré los sistemas internos que sostienen su operación 24/7. Diseñé cada módulo y panel para que los usuarios pudieran gestionar, auditar y corregir errores con total independencia, lo que redujo la carga de informática y dejó más tiempo para desarrollar.",
     puntos: [
-      "Evolución de la arquitectura backend y diseño de sistemas de procesamiento asíncrono con Django, Celery y Redis.",
-      "Integraciones con más de 10 APIs de e-commerce y marketplaces para automatizar la sincronización de pedidos y stock.",
-      "Mejoras de infraestructura en AWS: EC2, workers en segundo plano y pipelines de despliegue.",
-      "Refactorización de módulos heredados hacia un monolito modular, con documentación técnica y revisión de código.",
+      {
+        eje: "ERP interno",
+        texto:
+          "Monolito modular de más de 180 mil líneas que concentra la lógica del negocio. Desarrollé módulos de devoluciones masivas y automáticas, comisiones y gestión de stock, con procesamiento asíncrono en Celery y Redis.",
+      },
+      {
+        eje: "Integración con marketplaces",
+        texto:
+          "Desarrollé integraciones con más de 10 APIs de marketplaces y e-commerce, y mejoré la sincronización de pedidos y stock.",
+      },
+      {
+        eje: "Control antifraude",
+        texto:
+          "Gerencia me confió resolver una necesidad crítica: dar control y trazabilidad a los pedidos y su despacho. Rediseñé la arquitectura del proceso para cerrar brechas de seguridad y desarrollé el sistema completo, con detección de operaciones sospechosas según criterios de gerencia y un panel de aprobación.",
+      },
+      {
+        eje: "Despacho en bodega",
+        texto:
+          "Trabajé en la aplicación que agiliza los despachos con escaneo de códigos QR y de barras. Permite a los supervisores organizar equipos, paralelizar el trabajo y priorizar los pedidos según su plazo de entrega.",
+      },
+      {
+        eje: "Continuidad operacional",
+        texto:
+          "Corregí errores de raíz y reemplacé tareas que antes requerían un ticket por herramientas dentro de las propias aplicaciones. También mejoré la infraestructura en AWS y los pipelines de despliegue.",
+      },
     ],
     tecnologias: ["Python", "Django", "Celery", "Redis", "PostgreSQL", "Angular", "TypeScript", "AWS", "Docker", "GitLab CI/CD"],
   },
@@ -84,8 +107,24 @@ export const experiencia: Trabajo[] = [
     cargo: "Software Developer Intern",
     periodo: "Ene. 2023 – Mar. 2023",
     resumen:
-      "Herramientas internas y scripts de automatización en Unity para agilizar la creación de assets, en un equipo con Scrum y Kanban.",
-    puntos: [],
+      "Empresa chilena de desarrollo de software, creadora del videojuego Mix the Forgotten. Desarrollé tres extensiones del editor de Unity para que su equipo diseñara contenido de forma visual, más rápido y con menos errores:",
+    puntos: [
+      {
+        eje: "Importación de assets gráficos",
+        texto:
+          "Integra modelos 3D al sistema de crafteo del juego: ajusta su escala, posición y propiedades, y genera el prefab listo para usar, evitando inconsistencias.",
+      },
+      {
+        eje: "Diseño de niveles",
+        texto:
+          "Permite diseñar el terreno sobre una grilla, agregar elementos del juego y guardar los niveles para reutilizarlos.",
+      },
+      {
+        eje: "Creación de objetos y recetas",
+        texto:
+          "Permite armar visualmente la receta de un objeto, por ejemplo un martillo, eligiendo sus ingredientes y su orden. A partir de ese diseño genera automáticamente la receta y el prefab, que el equipo luego personaliza.",
+      },
+    ],
     tecnologias: ["Unity", "C#", "Editor Scripting", "GitLab"],
   },
   {

@@ -25,7 +25,7 @@ const versiones = logoOscuro
     </div>
     <p class="trabajo__cargo">{cargo}</p>
     <p class="trabajo__resumen">{resumen}</p>
-    {puntos.length > 0 && <ul class="trabajo__puntos">{puntos.map((p) => <li>{p}</li>)}</ul>}
+    {puntos.length > 0 && <ul class="trabajo__puntos">{puntos.map((p) => (typeof p === "string" ? <li>{p}</li> : <li><strong>{p.eje}</strong>{p.texto}</li>))}</ul>}
     <p class="tecnologias">{tecnologias.join(", ")}</p>
   </div>
 </li>
