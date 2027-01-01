@@ -163,8 +163,8 @@ export const experiencia: Trabajo[] = [
     resumen:
       "La empresa se preparaba para adoptar SAP como nuevo ERP y necesitaba documentar sus procesos internos de forma transversal. Participé en ese levantamiento:",
     puntos: [
-      "Entrevisté a personas de toda la empresa para entender cómo trabajaban y qué necesitaban.",
-      "Analicé y documenté cientos de procesos de áreas como contabilidad, finanzas, logística y recursos humanos, modelados en BPMN con Bizagi.",
+      "Entrevisté a personas de distintas áreas para entender cómo trabajaban y qué necesitaban.",
+      "Analicé y documenté cientos de procesos de negocio a lo largo de toda la empresa, modelados en BPMN con Bizagi.",
       "Dejé esa documentación como base para el equipo encargado de implementar SAP.",
     ],
     tecnologias: ["BPMN", "Bizagi Modeler"],
