@@ -1,13 +1,19 @@
 ---
+import { Image } from "astro:assets";
 import type { Trabajo } from "../data/contenido";
 type Props = Trabajo;
-const { empresa, cargo, periodo, resumen, puntos, tecnologias } = Astro.props;
+const { empresa, sitio, logo, logoCompleto, cargo, periodo, resumen, puntos, tecnologias } = Astro.props;
 ---
 
 <li class="trabajo">
-  <p class="trabajo__periodo">{periodo}</p>
   <div>
-    <h3>{empresa}</h3>
+    <p class="trabajo__periodo">{periodo}</p>
+    <a class:list={["trabajo__logo", { "trabajo__logo--completo": logoCompleto }]} href={sitio} target={sitio && "_blank"} rel={sitio && "noreferrer"} tabindex="-1" aria-hidden="true">
+      <Image src={logo} alt="" height={Math.min(logo.height, 160)} />
+    </a>
+  </div>
+  <div>
+    <h3>{sitio ? <a href={sitio} target="_blank" rel="noreferrer">{empresa}</a> : empresa}</h3>
     <p class="trabajo__cargo">{cargo}</p>
     <p class="trabajo__resumen">{resumen}</p>
     {puntos.length > 0 && <ul class="trabajo__puntos">{puntos.map((p) => <li>{p}</li>)}</ul>}

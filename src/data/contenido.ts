@@ -1,3 +1,10 @@
+import type { ImageMetadata } from "astro";
+import logoCapitalizarme from "../images/empresas/capitalizarme.svg";
+import logoAsiamerica from "../images/empresas/asiamerica.png";
+import logoAbstract from "../images/empresas/abstract-digital.png";
+import logoLoquace from "../images/empresas/loquace.png";
+import logoMelon from "../images/empresas/melon.png";
+
 // Todos los textos del sitio. Para actualizar el portafolio, basta con editar este archivo.
 
 export const perfil = {
@@ -14,6 +21,10 @@ export const perfil = {
 
 export interface Trabajo {
   empresa: string;
+  sitio?: string;
+  logo: ImageMetadata;
+  // El logo ya trae su propio fondo y ocupa todo el recuadro.
+  logoCompleto?: boolean;
   cargo: string;
   periodo: string;
   resumen: string;
@@ -24,6 +35,8 @@ export interface Trabajo {
 export const experiencia: Trabajo[] = [
   {
     empresa: "Capitalizarme",
+    sitio: "https://www.capitalizarme.com/",
+    logo: logoCapitalizarme,
     cargo: "Desarrollador Full Stack",
     periodo: "Sept. 2026 – hoy",
     resumen:
@@ -39,6 +52,8 @@ export const experiencia: Trabajo[] = [
   },
   {
     empresa: "Asiamerica",
+    sitio: "https://asiamerica.cl/",
+    logo: logoAsiamerica,
     cargo: "Ingeniero Full Stack",
     periodo: "Jul. 2025 – Sept. 2026",
     resumen: "ERP interno de retail, con una base de código de más de 180 mil líneas y operación 24/7.",
@@ -52,6 +67,9 @@ export const experiencia: Trabajo[] = [
   },
   {
     empresa: "Abstract Digital",
+    sitio: "https://www.abstractdw.com/",
+    logo: logoAbstract,
+    logoCompleto: true,
     cargo: "Software Developer Intern",
     periodo: "Ene. 2023 – Mar. 2023",
     resumen:
@@ -61,6 +79,7 @@ export const experiencia: Trabajo[] = [
   },
   {
     empresa: "Loquace",
+    logo: logoLoquace,
     cargo: "Desarrollador Full Stack",
     periodo: "Mar. 2022 – Dic. 2022",
     resumen:
@@ -70,6 +89,8 @@ export const experiencia: Trabajo[] = [
   },
   {
     empresa: "Empresas Melón",
+    sitio: "https://www.melon.cl/",
+    logo: logoMelon,
     cargo: "Practicante de procesos TI",
     periodo: "Ene. 2021 – Abr. 2021",
     resumen:
