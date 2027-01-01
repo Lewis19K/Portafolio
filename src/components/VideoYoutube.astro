@@ -1,0 +1,35 @@
+---
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+interface Props {
+  id: string;
+  titulo: string;
+  portada: ImageMetadata;
+}
+const { id, titulo, portada } = Astro.props;
+---
+
+<!-- YouTube se carga solo al reproducir; sin JavaScript, el enlace abre el video. -->
+<a class="video" href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noreferrer" data-youtube={id} data-titulo={titulo} aria-label={`Reproducir: ${titulo}`}>
+  <Image src={portada} alt="" widths={[480, 800, 1280]} sizes="(max-width: 800px) 100vw, 520px" />
+  <span class="video__boton">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"></path></svg>
+  </span>
+</a>
+
+<script>
+  document.querySelectorAll<HTMLAnchorElement>("[data-youtube]").forEach((enlace) => {
+    enlace.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      const marco = document.createElement("iframe");
+      marco.src = `https://www.youtube-nocookie.com/embed/${enlace.dataset.youtube}?autoplay=1&rel=0`;
+      marco.title = enlace.dataset.titulo ?? "";
+      marco.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      marco.allowFullscreen = true;
+      marco.referrerPolicy = "strict-origin-when-cross-origin";
+      enlace.replaceWith(marco);
+      marco.focus();
+    });
+  });
+</script>
