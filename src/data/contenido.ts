@@ -53,9 +53,10 @@ export const experiencia: Trabajo[] = [
     resumen:
       "Marketplace que busca democratizar la inversión inmobiliaria, conectando a inversionistas, inmobiliarias y brokers. Desarrollo y mejoro los sistemas con los que trabajan cada día.",
     puntos: [
-      "Desarrollo nuevas funcionalidades de punta a punta, desde entender la necesidad hasta ponerlas en producción.",
-      "Mantengo y mejoro los sistemas existentes para que sean más simples de usar, rápidos y confiables.",
-      "Trabajo junto a operaciones, producto y diseño para que cada mejora resuelva un problema real del negocio.",
+      "Desarrollo nuevas funcionalidades de punta a punta: modelo de datos y APIs REST en Django, e interfaces en React y Next.js.",
+      "Integro los distintos sistemas de la plataforma mediante APIs y eventos, para que la información sea consistente en todo el proceso de venta.",
+      "Mantengo y mejoro los sistemas existentes: optimizo consultas, caché y búsquedas, y resuelvo problemas en producción para que sean rápidos y confiables.",
+      "Trabajo junto a operaciones, producto y diseño para que cada mejora resuelva un problema real del negocio, con revisión de código, pruebas automatizadas e integración continua.",
     ],
     tecnologias: ["Python", "Django", "Next.js", "React", "TypeScript", "PostgreSQL", "Redis", "RabbitMQ", "Typesense", "AWS"],
   },
