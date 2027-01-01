@@ -44,6 +44,12 @@
         }
       }
 
+      &-date {
+        margin-bottom: 1.2rem;
+        color: $dark-grey;
+        font-weight: 700;
+      }
+
       & p > a {
         color: $secondary-color;
         text-decoration: underline;
@@ -52,6 +58,15 @@
         &:hover {
           color: $primary-color;
         }
+      }
+    }
+
+    &__logo {
+      width: 100% !important;
+      padding: 4rem 8rem;
+
+      @include respond(phone) {
+        padding: 2rem 3rem;
       }
     }
 
