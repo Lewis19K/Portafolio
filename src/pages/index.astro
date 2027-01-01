@@ -5,7 +5,7 @@ import "../styles/global.css";
 import Trabajo from "../components/Trabajo.astro";
 import VideoYoutube from "../components/VideoYoutube.astro";
 import Estudios from "../components/Estudios.astro";
-import { perfil, enfoque, experiencia, capas, ia, educacion, certificaciones } from "../data/contenido";
+import { perfil, sobreMi, experiencia, capas, ia, educacion, certificaciones } from "../data/contenido";
 import luis from "../images/luis.jpg";
 import iglesia from "../images/iglesia.jpg";
 import mixTheForgotten from "../images/mix-the-forgotten.jpg";
@@ -82,11 +82,11 @@ const sitio = new URL("/", Astro.site).href;
         </figure>
       </section>
 
-      <section id="enfoque" class="ancho seccion enfoque">
-        <h2>Cómo trabajo</h2>
+      <section id="sobre-mi" class="ancho seccion sobre-mi">
+        <h2>Sobre mí</h2>
         <div>
-          <p class="enfoque__intro">{enfoque.intro}</p>
-          {enfoque.detalle.map((p) => <p>{p}</p>)}
+          <p class="sobre-mi__intro">{sobreMi.intro}</p>
+          <p>{sobreMi.detalle}</p>
         </div>
       </section>
 

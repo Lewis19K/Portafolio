@@ -274,17 +274,17 @@ a {
   color: var(--texto-suave);
 }
 
-/* Cómo trabajo */
-.enfoque {
+/* Sobre mí */
+.sobre-mi {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
   gap: 1.5rem 3rem;
 }
-.enfoque p + p {
+.sobre-mi p + p {
   margin-top: 1rem;
   color: var(--texto-suave);
 }
-.enfoque .enfoque__intro {
+.sobre-mi .sobre-mi__intro {
   font-size: 1.3rem;
   line-height: 1.45;
 }
@@ -582,7 +582,7 @@ a {
 
   .portada,
   .trabajo,
-  .enfoque,
+  .sobre-mi,
   .proyecto--principal,
   .proyecto--compacto,
   .proyecto__medios,
