@@ -3,7 +3,7 @@ import type { ImageMetadata } from "astro";
 import { Image } from "astro:assets";
 import type { Trabajo } from "../data/contenido";
 type Props = Trabajo;
-const { empresa, sitio, logo, logoOscuro, cargo, periodo, resumen, puntos, tecnologias } = Astro.props;
+const { empresa, sitio, logo, logoOscuro, cargo, periodo, resumen, productos, puntos, tecnologias } = Astro.props;
 
 // Misma superficie para todos los logos, así ninguno pesa más por ser alargado o cuadrado.
 const ancho = (l: ImageMetadata) => Math.round(Math.min(168, Math.sqrt((5900 * l.width) / l.height)));
@@ -25,6 +25,16 @@ const versiones = logoOscuro
     </div>
     <p class="trabajo__cargo">{cargo}</p>
     <p class="trabajo__resumen">{resumen}</p>
+    {productos && (
+      <ul class="trabajo__productos">
+        {productos.map((p) => (
+          <li>
+            <h4><a class="enlace" href={p.sitio} target="_blank" rel="noreferrer">{p.nombre}</a></h4>
+            <p>{p.texto}</p>
+          </li>
+        ))}
+      </ul>
+    )}
     {puntos.length > 0 && <ul class="trabajo__puntos">{puntos.map((p) => <li>{p}</li>)}</ul>}
     <p class="tecnologias">{tecnologias.join(", ")}</p>
   </div>

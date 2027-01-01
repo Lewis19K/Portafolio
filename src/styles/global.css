@@ -314,6 +314,7 @@ a {
 }
 
 .trabajo__resumen,
+.trabajo__productos,
 .trabajo__puntos {
   max-width: 44rem;
 }
@@ -334,6 +335,21 @@ a {
 
 .trabajo__resumen {
   margin-top: 0.75rem;
+}
+
+.trabajo__productos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 2.5rem;
+  margin-block: 1.25rem 1.5rem;
+}
+.trabajo__productos h4 {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+.trabajo__productos p {
+  margin-top: 0.35rem;
 }
 
 .trabajo__puntos {
@@ -554,6 +570,7 @@ a {
   .proyecto--principal,
   .proyecto--compacto,
   .proyecto__medios,
+  .trabajo__productos,
   .capa,
   .ia__practicas,
   .formacion {

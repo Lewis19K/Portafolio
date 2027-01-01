@@ -16,7 +16,7 @@ export const perfil = {
   rol: "Desarrollador Full Stack",
   titular: "Desarrollo plataformas web de punta\u00a0a\u00a0punta, del modelo de datos a la interfaz.",
   intro:
-    "Soy Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María. Hoy trabajo en Capitalizarme, en una plataforma inmobiliaria compuesta por varios servicios, principalmente con Python, Django, React y Next.js.",
+    "Soy Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María. Hoy trabajo en Capitalizarme, un marketplace que busca democratizar la inversión inmobiliaria, donde mejoro las plataformas que usan brokers e inmobiliarias con Python, Django, React y Next.js.",
   lugar: "Santiago, Chile",
   linkedin: "https://www.linkedin.com/in/luiscorralesp/",
   github: "https://github.com/Lewis19K",
@@ -32,6 +32,7 @@ export interface Trabajo {
   cargo: string;
   periodo: string;
   resumen: string;
+  productos?: { nombre: string; sitio: string; texto: string }[];
   puntos: string[];
   tecnologias: string[];
 }
@@ -45,13 +46,26 @@ export const experiencia: Trabajo[] = [
     cargo: "Desarrollador Full Stack",
     periodo: "Sept. 2026 – hoy",
     resumen:
-      "Plataforma inmobiliaria (proptech) que conecta inmobiliarias, brokers e inversionistas, sobre una arquitectura de servicios: API central, CMS, portales web y funciones serverless.",
+      "Marketplace inmobiliario que busca democratizar la inversión en propiedades, conectando a inversionistas, inmobiliarias y brokers. Mantengo y mejoro el software con el que opera el negocio, y desarrollo nuevas funcionalidades de punta a punta, principalmente en dos productos:",
+    productos: [
+      {
+        nombre: "Broker Center",
+        sitio: "https://ventas.capitalizarme.com/",
+        texto:
+          "La plataforma con la que los brokers asesoran a sus clientes. Mejoro cómo encuentran, comparan y cotizan proyectos: buscador, filtros, mapa, listas, cotizador y solicitud de visitas.",
+      },
+      {
+        nombre: "Seller Center",
+        sitio: "https://seller.capitalizarme.com/",
+        texto:
+          "El panel donde las inmobiliarias administran su oferta. Les doy más autonomía y control sobre lo que publican: proyectos, unidades, carga masiva de stock, fechas de entrega y condiciones comerciales.",
+      },
+    ],
     puntos: [
-      "Diseño e implementación de funcionalidades completas, desde el modelo de datos y las APIs REST en Django hasta las interfaces en Next.js: cotizador, condiciones de pago, solicitud de visitas y avance de obra.",
-      "Integración entre servicios mediante eventos con RabbitMQ y AWS Lambda, cuidando la compatibilidad de los contratos y el orden de despliegue.",
-      "Optimización de consultas, índices en PostgreSQL y caché en Redis, además de la indexación del buscador de proyectos en Typesense.",
-      "Mejora de la experiencia de uso en los portales de brokers e inmobiliarias: listados, filtros, accesibilidad y diseño adaptable a móvil.",
-      "Trabajo con Kanban, revisión de código, pruebas automatizadas e integración continua, junto a operaciones, producto y diseño.",
+      "Convierto necesidades del negocio en soluciones concretas junto a operaciones, producto y diseño, desde el análisis del problema hasta su puesta en producción.",
+      "Cuido que precios, cuotas y datos de brokers sean consistentes entre los sistemas que participan en una venta, integrados mediante APIs y eventos con RabbitMQ y AWS Lambda.",
+      "Investigo y resuelvo problemas en producción, y optimizo consultas y búsquedas con PostgreSQL, Redis y Typesense, para dar continuidad a la operación comercial.",
+      "Trabajo con Kanban, revisión de código, pruebas automatizadas e integración continua.",
     ],
     tecnologias: ["Python", "Django", "PostgreSQL", "Redis", "RabbitMQ", "Typesense", "Next.js", "React", "TypeScript", "AWS Lambda"],
   },
