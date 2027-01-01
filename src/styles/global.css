@@ -420,37 +420,21 @@ a {
   margin-top: 2rem;
 }
 
-/* Contacto */
-.contacto > p:first-of-type {
-  margin-top: 0.75rem;
-  color: var(--texto-suave);
-}
-
-.contacto__correo {
-  display: inline-block;
-  margin-top: 2rem;
-  font-size: clamp(1.3rem, 0.7rem + 2.9vw, 2.75rem);
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  text-decoration-color: var(--acento);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.2em;
-}
-.contacto__correo:hover {
-  color: var(--acento);
-}
-
-.contacto__redes {
+/* Pie */
+.pie {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem 1.75rem;
-  margin-top: 2rem;
-}
-
-.pie {
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
   padding-block: 2rem;
   border-top: 1px solid var(--linea);
   font-size: 0.95rem;
+}
+
+.pie__enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
 }
 
 @media (max-width: 800px) {
