@@ -19,7 +19,7 @@ jobs:
       - name: Setup Node.js environment
         uses: actions/setup-node@v2.1.2
         with:
-          node-version: '16'  # O ajusta según la versión de Node.js que prefieras
+          node-version: '20'
 
       - name: Install project dependencies
         run: npm install
@@ -28,6 +28,8 @@ jobs:
         run: npm run build
 
       - name: Deploy to Github Pages
+        # En los PR solo se compila; se publica al llegar a main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: peaceiris/actions-gh-pages@v3
 
         with:

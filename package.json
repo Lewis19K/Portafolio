@@ -14,11 +14,12 @@
   },
   "keywords": [],
   "author": "Luis Corrales",
-  "homepage": "https://Lewis19K.github.io/",
+  "homepage": "https://luiscorrales.netlify.app/",
   "devDependencies": {
     "@parcel/transformer-sass": "^2.14.4",
     "parcel": "^2.14.4",
-    "prettier": "^2.4.1"
+    "prettier": "^2.4.1",
+    "svgo": "^3.3.5"
   },
   "dependencies": {
     "@popperjs/core": "^2.10.2",

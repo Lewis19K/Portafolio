@@ -1,22 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" class="sr">
+<html lang="es" class="sr">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="shortcut icon" type="image/png" href="assets/portfolioicon.png" />
 
-    <!-- Todo: put here your site title -->
     <title>Luis Corrales | Portafolio</title>
-    <!-- Todo: add some coding keywords below - e.g: (javascript, yourusername, etc) -->
-    <meta name="keywords" content="Lewis19K, Luis Corrales, software, Python, Django, Angular, UTFSM" />
-    <!-- Todo: improve your SEO by adding a small description of you -->
+    <meta name="keywords" content="Lewis19K, Luis Corrales, desarrollador full stack, Python, Django, React, Next.js, TypeScript, UTFSM" />
     <meta
       name="description"
-      content="Portafolio de Luis Corrales, Ingeniero de Desarrollo especializado en Python, Django, Angular, TypeScript, PostgreSQL y AWS."
+      content="Portafolio de Luis Corrales, desarrollador full stack: Python, Django, React, Next.js, TypeScript, PostgreSQL y AWS."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:url" content="https://luiscorrales.netlify.app/" />
+    <meta property="og:title" content="Luis Corrales | Desarrollador Full Stack" />
+    <meta property="og:description" content="Experiencia, proyectos y contacto de Luis Corrales, desarrollador full stack." />
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="styles.scss" />
     <script
@@ -28,13 +28,26 @@
   <body>
     <div id="top"></div>
 
+    <!-- **** Menú **** -->
+    <nav class="site-nav" aria-label="Secciones">
+      <a class="site-nav__brand" href="#top">Luis Corrales</a>
+      <div class="site-nav__links">
+        <a href="#about">Sobre mí</a>
+        <a href="#experience">Experiencia</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#education">Educación</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#contact">Contacto</a>
+      </div>
+    </nav>
+
     <!-- **** Hero Section **** -->
     <section id="hero" class="jumbotron">
       <div class="container">
         <h1 class="hero-title load-hidden">
           Hola, soy <span class="text-color-main">Luis Corrales</span>
           <br />
-          Ingeniero de Desarrollo.
+          Desarrollador Full Stack.
           Bienvenid@ a mi portafolio.
         </h1>
         <p class="hero-cta load-hidden">
@@ -54,28 +67,30 @@
           <div class="col-md-6 col-sm-12">
             <div class="about-wrapper__image load-hidden">
               <img
-                alt="Profile Image"
+                alt="Luis Corrales"
                 class="img-fluid rounded shadow-lg"
                 height="auto"
                 width="300px"
-                src="assets/LUIS.jpg"
+                src="assets/luis-corrales.jpg"
               />
             </div>
           </div>
           <div class="col-md-6 col-sm-12">
             <div class="about-wrapper__info load-hidden">
               <p class="about-wrapper__info-text">
-                Soy Ingeniero Civil en Informática titulado de la Universidad Técnica Federico Santa María, con experiencia en desarrollo de software utilizando tecnologías como Python, Django, Angular, TypeScript, PostgreSQL, Redis, Docker y AWS.
-                Me especializo en construir APIs robustas, automatizar flujos de trabajo y diseñar soluciones eficientes que aportan valor real en entornos de alto impacto.
+                Soy Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María y desarrollador full stack. Trabajo principalmente con Python, Django, React, Next.js, TypeScript, PostgreSQL, Redis y AWS.
               </p>
               <p class="about-wrapper__info-text">
-                Actualmente me desempeño como Ingeniero de Desarrollo en Asiamerica SPA, donde lidero el desarrollo fullstack de sistemas internos usados principalmente por logística, el área comercial y la totalidad de la empresa, incluyendo el desarrollo de APIs REST, pipelines CI/CD, integración de APIs externas, automatizaciones con Selenium y despliegues en la nube.
+                Actualmente soy Desarrollador Full Stack en Capitalizarme, donde desarrollo funcionalidades de punta a punta en una plataforma inmobiliaria compuesta por varios servicios: desde el modelo de datos y las APIs hasta la interfaz.
               </p>
               <p class="about-wrapper__info-text">
-                También cuento con experiencia previa en desarrollo de herramientas internas en Unity, simulaciones VR, y modelado de procesos empresariales en contexto de migraciones ERP.
+                Antes trabajé en el ERP interno de Asiamerica, con procesamiento asíncrono e integraciones con marketplaces. También he desarrollado herramientas internas en Unity, una simulación de realidad virtual y modelado de procesos para una migración a SAP.
               </p>
               <p class="about-wrapper__info-text">
-                Soy analítico, autodidacta, orientado al detalle y comprometido con las buenas prácticas, la comunicación efectiva y la mejora continua.
+                Incorporo la ingeniería de IA en mi forma de desarrollar: diseño flujos con agentes en Claude Code, orquesto tareas en paralelo con Herdr y ajusto el harness (contexto, herramientas, permisos y verificación) a medida que evolucionan las prácticas del área.
+              </p>
+              <p class="about-wrapper__info-text">
+                Soy analítico, autodidacta y orientado al detalle. Me interesa convertir necesidades de negocio en soluciones claras, mantenibles y eficientes.
               </p>
               <span class="d-flex mt-3">
                 <a
@@ -99,120 +114,140 @@
         <div class="experience-wrapper">
           <h2 class="section-title dark-blue-text">Experiencia Profesional</h2>
 
-          <!-- Experiencia 1 -->
           <div class="row">
             <div class="col-lg-4 col-sm-12">
               <div class="experience-wrapper__text load-hidden">
-                <h3 class="experience-wrapper__text-title">
-                  Ingeniero de Desarrollo — Asiamerica Importaciones SPA (2025 – Actualidad)
-                </h3>
+                <h3 class="experience-wrapper__text-title">Desarrollador Full Stack — Capitalizarme</h3>
+                <p class="experience-wrapper__text-date">Septiembre 2026 – Actualidad</p>
                 <p class="about-wrapper__info-text">
-                  <strong>Tecnologías:</strong> Python, Django, TypeScript, Angular, PostgreSQL, Redis, AWS, Docker, GitLab, CI/CD, Selenium.
+                  <strong>Tecnologías:</strong> Python, Django, PostgreSQL, Redis, RabbitMQ, Typesense, Next.js, React, TypeScript, Tailwind CSS, AWS Lambda.
                 </p>
                 <ul>
-                  <li>Desarrollo y mantenimiento de APIs REST escalables.</li>
-                  <li>Modelado de bases de datos PostgreSQL y arquitectura backend.</li>
-                  <li>Automatización de procesos internos con Selenium.</li>
-                  <li>Implementación de pipelines CI/CD y despliegues en AWS.</li>
-                  <li>Soporte y nuevas funcionalidades para sistemas internos.</li>
+                  <li>Desarrollo full stack de una plataforma inmobiliaria (proptech) que conecta inmobiliarias, brokers e inversionistas, sobre una arquitectura de servicios: API central, CMS, portales web y funciones serverless.</li>
+                  <li>Diseño e implementación de funcionalidades de punta a punta, desde el modelo de datos y las APIs REST en Django hasta las interfaces en Next.js y React: cotizador, condiciones de pago, solicitud de visitas y avance de obra.</li>
+                  <li>Integración entre servicios mediante eventos con RabbitMQ y AWS Lambda, cuidando la compatibilidad de los contratos y el orden de despliegue.</li>
+                  <li>Optimización de consultas, índices en PostgreSQL y uso de caché en Redis, además de la indexación del buscador de proyectos en Typesense.</li>
+                  <li>Mejora de la experiencia de uso en los portales de brokers e inmobiliarias: listados, filtros, accesibilidad y diseño adaptable a móvil.</li>
+                  <li>Desarrollo asistido por IA con Claude Code y Herdr: agentes y skills propios, orquestación de tareas en varios repositorios y revisión humana antes de integrar cada cambio.</li>
+                  <li>Trabajo con tablero Kanban, revisión de código, pruebas automatizadas e integración continua, en coordinación con las áreas de operaciones, producto y diseño.</li>
                 </ul>
               </div>
             </div>
             <div class="col-lg-8 col-sm-12">
               <div class="experience-wrapper__image load-hidden">
-                <a rel="noreferrer" target="_blank" href="assets/asiamerica.png">
-                  <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
-                    <img src="assets/asiamerica.png" alt="Asiamerica" class="img-fluid" />
-                  </div>
-                </a>
+                <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                  <img src="assets/capitalizarme.svg" alt="Logo de Capitalizarme" class="img-fluid experience-wrapper__logo" loading="lazy" />
+                </div>
               </div>
             </div>
           </div>
 
-          <!-- Experiencia 2 -->
           <div class="row mt-5">
             <div class="col-lg-4 col-sm-12">
               <div class="experience-wrapper__text load-hidden">
-                <h3 class="experience-wrapper__text-title">
-                  Desarrollador de Software — Abstract Digital SpA (2023)
-                </h3>
+                <h3 class="experience-wrapper__text-title">Ingeniero Full Stack — Asiamerica</h3>
+                <p class="experience-wrapper__text-date">Julio 2025 – Septiembre 2026</p>
                 <p class="about-wrapper__info-text">
-                  <strong>Tecnologías:</strong> Unity, C#, Editor Scripting.
+                  <strong>Tecnologías:</strong> Python, Django, Celery, Redis, PostgreSQL, TypeScript, Angular, AWS, Docker, GitLab CI/CD, Selenium.
                 </p>
                 <ul>
-                  <li>Creación de herramientas internas en Unity Editor Scripting.</li>
-                  <li>Automatización de procesos clave en desarrollo de videojuegos tipo crafting.</li>
+                  <li>Desarrollo y evolución de la arquitectura backend del ERP interno de retail, una base de código de más de 180 mil líneas.</li>
+                  <li>Diseño de sistemas de procesamiento asíncrono con Python, Django, Celery y Redis para dar continuidad a la operación 24/7.</li>
+                  <li>Integraciones con más de 10 APIs de e-commerce y marketplaces (ventas, inventario y canales) para automatizar la sincronización de pedidos y stock.</li>
+                  <li>Mejoras de DevOps y de la confiabilidad de la infraestructura en AWS: EC2, workers en segundo plano y pipelines de despliegue.</li>
+                  <li>Refactorización de módulos heredados hacia un monolito modular, con documentación técnica, revisión de código y buenas prácticas.</li>
+                  <li>Colaboración con el equipo de TI en propuestas de arquitectura para mejorar la calidad y mantenibilidad del sistema.</li>
                 </ul>
               </div>
             </div>
             <div class="col-lg-8 col-sm-12">
               <div class="experience-wrapper__image load-hidden">
-                <a rel="noreferrer" target="_blank" href="assets/abstract-digital.png">
-                  <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
-                    <img src="assets/abstract-digital.png" alt="Abstract Digital" class="img-fluid" />
-                  </div>
-                </a>
+                <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                  <img src="assets/asiamerica.png" alt="Logo de Asiamerica" class="img-fluid" loading="lazy" />
+                </div>
               </div>
             </div>
           </div>
 
-          <!-- Experiencia 3 -->
           <div class="row mt-5">
             <div class="col-lg-4 col-sm-12">
               <div class="experience-wrapper__text load-hidden">
-                <h3 class="experience-wrapper__text-title">
-                  Desarrollador Full Stack — Loquace (FESW 2022)
-                </h3>
+                <h3 class="experience-wrapper__text-title">Software Developer Intern — Abstract Digital SpA</h3>
+                <p class="experience-wrapper__text-date">Enero 2023 – Marzo 2023</p>
                 <p class="about-wrapper__info-text">
-                  <strong>Tecnologías:</strong> Unity, C#, IBM Watson, Firebase/Firestore.
+                  <strong>Tecnologías:</strong> Unity, C#, Editor Scripting, Git, GitLab.
                 </p>
                 <ul>
-                  <li>Desarrollo de simulación VR en Unity con C#.</li>
-                  <li>Integración de IBM Watson (STT/TTS) y Firebase/Firestore.</li>
+                  <li>Desarrollo de herramientas internas y scripts de automatización para agilizar la creación de assets y el flujo de trabajo en Unity.</li>
+                  <li>Programación de utilidades a medida para el equipo con C# y Unity Editor Scripting.</li>
+                  <li>Control de versiones y trabajo colaborativo con Git y GitLab.</li>
+                  <li>Participación en ceremonias Scrum y flujos de trabajo Kanban.</li>
                 </ul>
               </div>
             </div>
             <div class="col-lg-8 col-sm-12">
               <div class="experience-wrapper__image load-hidden">
-                <a rel="noreferrer" target="_blank" href="assets/loquace.png">
-                  <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
-                    <img src="assets/loquace.png" alt="Loquace" class="img-fluid" />
-                  </div>
-                </a>
+                <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                  <img src="assets/abstract-digital.png" alt="Abstract Digital" class="img-fluid" loading="lazy" />
+                </div>
               </div>
             </div>
           </div>
 
-          <!-- Experiencia 4 -->
           <div class="row mt-5">
             <div class="col-lg-4 col-sm-12">
               <div class="experience-wrapper__text load-hidden">
-                <h3 class="experience-wrapper__text-title">
-                  Practicante — Empresas Melón (2021)
-                </h3>
+                <h3 class="experience-wrapper__text-title">Desarrollador Full Stack — Loquace</h3>
+                <p class="experience-wrapper__text-date">Marzo 2022 – Diciembre 2022</p>
+                <p class="about-wrapper__info-text">
+                  <strong>Tecnologías:</strong> Unity, C#, IBM Watson, Firebase/Firestore, Angular, Bootstrap.
+                </p>
                 <ul>
-                  <li>Modelado de procesos en BPMN para migración a SAP.</li>
-                  <li>Levantamiento y documentación de requerimientos.</li>
+                  <li>Desarrollo de una plataforma interactiva de realidad virtual, presentada en la Feria de Software UTFSM 2022.</li>
+                  <li>Lógica central de la simulación en Unity con C#, programación asíncrona y corrutinas.</li>
+                  <li>Integración de servicios de IA de IBM Watson (voz a texto y texto a voz) para la interacción en lenguaje natural en tiempo real.</li>
+                  <li>Sincronización de datos en la nube con Firebase y Cloud Firestore.</li>
+                  <li>Dashboard web de métricas, adaptable a distintos dispositivos, con Angular y Bootstrap.</li>
+                  <li>Gestión del proyecto con metodologías ágiles: Scrum, Kanban y Gitflow.</li>
                 </ul>
               </div>
             </div>
             <div class="col-lg-8 col-sm-12">
               <div class="experience-wrapper__image load-hidden">
-                <a rel="noreferrer" target="_blank" href="assets/melon.png">
-                  <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
-                    <img src="assets/melon.png" alt="Empresas Melón" class="img-fluid" />
-                  </div>
-                </a>
+                <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                  <img src="assets/loquace.jpg" alt="Loquace" class="img-fluid" loading="lazy" />
+                </div>
               </div>
             </div>
           </div>
 
+          <div class="row mt-5">
+            <div class="col-lg-4 col-sm-12">
+              <div class="experience-wrapper__text load-hidden">
+                <h3 class="experience-wrapper__text-title">Practicante de procesos TI — Empresas Melón</h3>
+                <p class="experience-wrapper__text-date">Enero 2021 – Abril 2021</p>
+                <p class="about-wrapper__info-text">
+                  <strong>Tecnologías:</strong> BPMN, Bizagi Modeler.
+                </p>
+                <ul>
+                  <li>Levantamiento de procesos de negocio y flujos de sistemas para la implementación del ERP SAP en toda la empresa.</li>
+                  <li>Modelado de procesos de punta a punta con el estándar BPMN en Bizagi Modeler.</li>
+                  <li>Análisis de requerimientos con distintas áreas y traducción de necesidades del negocio a especificaciones técnicas.</li>
+                  <li>Documentación técnica e informes para los consultores externos de SAP.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-8 col-sm-12">
+              <div class="experience-wrapper__image load-hidden">
+                <div class="thumbnail rounded js-tilt" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                  <img src="assets/melon.png" alt="Logo de Empresas Melón" class="img-fluid" loading="lazy" />
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-
-
-
     <!-- /END Experience Section -->
 
     <!-- **** Projects Section **** -->
@@ -246,7 +281,7 @@
                     data-tilt-max-glare="0.5"
                     class="thumbnail rounded js-tilt"
                   >
-                    <img alt="Project Image" class="img-fluid" src="assets/ARSIS2.png" />
+                    <img alt="Arsis" class="img-fluid" src="assets/ARSIS2.png" loading="lazy" />
                   </div>
                 </a>
               </div>
@@ -290,7 +325,16 @@
                     data-tilt-max-glare="0.5"
                     class="thumbnail rounded js-tilt"
                   >
-                    <img alt="Project Image" class="img-fluid" src="assets/gif_tool.gif" />
+                    <video
+                      class="img-fluid"
+                      src="assets/herramienta-unity.mp4"
+                      poster="assets/herramienta-unity.jpg"
+                      aria-label="Demostración de la herramienta en el editor de Unity"
+                      autoplay
+                      muted
+                      loop
+                      playsinline
+                    ></video>
                   </div>
                 </a>
               </div>
@@ -303,14 +347,14 @@
               <div class="project-wrapper__text load-hidden">
                 <h3 class="project-wrapper__text-title">🙏 Iglesia Bautista El Salvador</h3>
                 <p class="about-wrapper__info-text">
-                  Desarrollo completo del sitio web institucional: diseño en Figma, desarrollo en React y despliegue en Netlify. Sitio totalmente responsive y optimizado.
+                  Sitio web institucional, desde el diseño en Figma hasta el despliegue en Netlify. La iglesia edita los contenidos en un panel de Sanity, sin tocar código. Incluye recursos descargables con filtros, carrusel de fotos y videos, y una copia local de respaldo para parte del contenido.
                 </p>
                 <p class="about-wrapper__info-text">
-                  <strong>Tecnologías:</strong> React, JavaScript, CSS, Figma, Netlify.
+                  <strong>Tecnologías:</strong> React 19, Vite, JavaScript, CSS, Sanity, Figma, Netlify.
                 </p>
                 <a
                   class="cta-btn cta-btn--hero"
-                  href="https://www.iglesiabautistaelsalvador.cl"
+                  href="https://iglesiabautistaelsalvador.cl"
                   target="_blank"
                   rel="noreferrer"
                   >Ver sitio</a
@@ -320,7 +364,7 @@
             <div class="col-lg-8 col-sm-12">
               <div class="project-wrapper__image load-hidden">
                 <a
-                  href="https://www.iglesiabautistaelsalvador.cl"
+                  href="https://iglesiabautistaelsalvador.cl"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -332,9 +376,10 @@
                     class="thumbnail rounded js-tilt"
                   >
                     <img
-                      alt="Project Image"
+                      alt="Portada del sitio de la Iglesia Bautista El Salvador"
                       class="img-fluid"
-                      src="assets/ibs-desktop-mockup.png"
+                      src="assets/ibs-2026.jpg"
+                      loading="lazy"
                     />
                   </div>
                 </a>
@@ -374,73 +419,140 @@
     </section>
     <!-- /END Projects Section -->
 
+    <!-- **** Educación **** -->
+    <section id="education" class="education-section">
+      <div class="container">
+        <h2 class="section-title load-hidden">Educación</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <h3 class="education-section__title">Ingeniería Civil en Informática</h3>
+            <p>Universidad Técnica Federico Santa María</p>
+            <p class="education-section__date">2018 – 2024 · Titulado</p>
+          </div>
+          <div class="col-md-6">
+            <h3 class="education-section__title">Enseñanza Media</h3>
+            <p>Instituto Nacional General José Miguel Carrera</p>
+            <p class="education-section__date">2012 – 2017</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END Educación -->
+
     <!-- **** Skills Section **** -->
     <section id="skills" class="skills-section">
       <div class="container">
         <h2 class="section-title load-hidden">Habilidades</h2>
-        <p class="section-description">Tecnologías que utilizo y domino</p>
+        <p class="section-description">Tecnologías con las que he trabajado</p>
         <div class="row">
-          <div class="col-md-6">
-            <div class="skill">
-              <label for="python"><i class="fab fa-python"></i> Python</label>
-              <progress id="python" value="90" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="django"><i class="fas fa-leaf"></i> Django</label>
-              <progress id="django" value="85" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="typescript"><i class="fas fa-code"></i> TypeScript</label>
-              <progress id="typescript" value="80" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="angular"><i class="fa-brands fa-angular"></i> Angular</label>
-              <progress id="angular" value="75" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="html"><i class="fab fa-html5"></i> HTML5</label>
-              <progress id="html" value="85" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="css"><i class="fab fa-css3-alt"></i> CSS3</label>
-              <progress id="css" value="75" max="100"></progress>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Backend</h3>
+              <ul class="skill-group__list">
+                <li>Python</li>
+                <li>Django / DRF</li>
+                <li>Celery</li>
+                <li>RabbitMQ</li>
+                <li>APIs REST</li>
+              </ul>
             </div>
           </div>
-          <div class="col-md-6">
-            <div class="skill">
-              <label for="postgres"><i class="fas fa-database"></i> PostgreSQL</label>
-              <progress id="postgres" value="80" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="react"><i class="fa-brands fa-react"></i> React</label>
-              <progress id="react" value="75" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="aws"><i class="fab fa-aws"></i> AWS</label>
-              <progress id="aws" value="65" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="docker"><i class="fab fa-docker"></i> Docker</label>
-              <progress id="docker" value="70" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="git"><i class="fab fa-git-alt"></i> Git</label>
-              <progress id="git" value="80" max="100"></progress>
-            </div>
-            <div class="skill">
-              <label for="trello"><i class="fa-brands fa-trello"></i></i> Trello</label>
-              <progress id="trello" value="80" max="100"></progress>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Frontend</h3>
+              <ul class="skill-group__list">
+                <li>React</li>
+                <li>Next.js</li>
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>Angular</li>
+                <li>Tailwind CSS</li>
+                <li>HTML y CSS</li>
+              </ul>
             </div>
           </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Datos y búsqueda</h3>
+              <ul class="skill-group__list">
+                <li>PostgreSQL</li>
+                <li>Redis</li>
+                <li>Typesense</li>
+                <li>Firestore</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Cloud, DevOps y calidad</h3>
+              <ul class="skill-group__list">
+                <li>AWS</li>
+                <li>Docker</li>
+                <li>GitHub Actions</li>
+                <li>GitLab CI/CD</li>
+                <li>Linux</li>
+                <li>Pruebas automatizadas</li>
+                <li>Selenium</li>
+                <li>Git</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Ingeniería de IA</h3>
+              <ul class="skill-group__list">
+                <li>Claude Code</li>
+                <li>Herdr</li>
+                <li>Orquestación de agentes</li>
+                <li>Diseño de harness</li>
+                <li>Ingeniería de contexto</li>
+                <li>Skills y subagentes</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Otros</h3>
+              <ul class="skill-group__list">
+                <li>C#</li>
+                <li>Unity</li>
+                <li>Sanity</li>
+                <li>Figma</li>
+                <li>BPMN</li>
+                <li>n8n</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="certifications">
+          <h3 class="skill-group__title">Certificaciones</h3>
+          <p>
+            <strong>Meta Front-End Developer</strong> — Meta, marzo de 2025. Incluye React avanzado, principios de UX/UI y control de versiones.
+          </p>
         </div>
       </div>
     </section>
     <!-- /END Skills Section -->
 
+    <!-- **** Contacto **** -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title load-hidden" style="color: azure;">Contacto</h2>
+        <div class="contact-wrapper load-hidden">
+          <p class="contact-wrapper__text">¿Quieres conversar sobre un proyecto o una oportunidad?</p>
+          <div class="contact-wrapper__actions">
+            <a class="cta-btn cta-btn--resume" href="mailto:luis.corrales@sansano.usm.cl">Escríbeme</a>
+            <a class="cta-btn cta-btn--resume" href="https://www.linkedin.com/in/luiscorralesp/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END Contacto -->
+
     <!-- **** Footer **** -->
     <footer class="footer navbar-static-bottom">
       <div class="container">
-        <a rel="noreferrer" href="#top" class="back-to-top">
+        <a rel="noreferrer" href="#top" class="back-to-top" aria-label="Volver arriba">
           <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
         </a>
         <div class="social-links">
@@ -448,10 +560,11 @@
             rel="noreferrer"
             href="https://www.linkedin.com/in/luiscorralesp/"
             target="_blank"
+            aria-label="LinkedIn"
           >
             <i class="fab fa-linkedin-in"></i>
           </a>
-          <a rel="noreferrer" href="https://github.com/Lewis19K" target="_blank">
+          <a rel="noreferrer" href="https://github.com/Lewis19K" target="_blank" aria-label="GitHub">
             <i class="fab fa-github"></i>
           </a>
         </div>
@@ -459,7 +572,7 @@
         <hr />
 
         <p class="footer__text">
-          © 2025 - Portafolio de
+          © 2026 - Portafolio de
           <a
             rel="noreferrer"
             href="https://github.com/Lewis19K"
