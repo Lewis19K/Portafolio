@@ -38,7 +38,6 @@ export interface Trabajo {
   cargo: string;
   periodo: string;
   resumen: string;
-  productos?: { nombre: string; texto: string }[];
   puntos: string[];
   tecnologias: string[];
 }
@@ -52,26 +51,13 @@ export const experiencia: Trabajo[] = [
     cargo: "Desarrollador Full Stack",
     periodo: "Sept. 2026 – hoy",
     resumen:
-      "Marketplace inmobiliario que busca democratizar la inversión en propiedades, conectando a inversionistas, inmobiliarias y brokers. Mantengo y mejoro el software con el que opera el negocio, y desarrollo nuevas funcionalidades de punta a punta, principalmente en dos productos:",
-    productos: [
-      {
-        nombre: "Broker Center",
-        texto:
-          "La plataforma con la que los brokers asesoran a sus clientes. Mejoro cómo encuentran, comparan y cotizan proyectos: buscador, filtros, mapa, listas, cotizador y solicitud de visitas.",
-      },
-      {
-        nombre: "Seller Center",
-        texto:
-          "El panel donde las inmobiliarias administran su oferta. Les doy más autonomía y control sobre lo que publican: proyectos, unidades, carga masiva de stock, fechas de entrega y condiciones comerciales.",
-      },
-    ],
+      "Marketplace que busca democratizar la inversión inmobiliaria, conectando a inversionistas, inmobiliarias y brokers. Desarrollo y mejoro los sistemas con los que trabajan cada día.",
     puntos: [
-      "Convierto necesidades del negocio en soluciones concretas junto a operaciones, producto y diseño, desde el análisis del problema hasta su puesta en producción.",
-      "Cuido que precios, cuotas y datos de brokers sean consistentes entre los sistemas que participan en una venta, integrados mediante APIs y eventos con RabbitMQ y AWS Lambda.",
-      "Investigo y resuelvo problemas en producción, y optimizo consultas y búsquedas con PostgreSQL, Redis y Typesense, para dar continuidad a la operación comercial.",
-      "Trabajo con Kanban, revisión de código, pruebas automatizadas e integración continua.",
+      "Desarrollo nuevas funcionalidades de punta a punta, desde entender la necesidad hasta ponerlas en producción.",
+      "Mantengo y mejoro los sistemas existentes para que sean más simples de usar, rápidos y confiables.",
+      "Trabajo junto a operaciones, producto y diseño para que cada mejora resuelva un problema real del negocio.",
     ],
-    tecnologias: ["Python", "Django", "PostgreSQL", "Redis", "RabbitMQ", "Typesense", "Next.js", "React", "TypeScript", "AWS Lambda"],
+    tecnologias: ["Python", "Django", "Next.js", "React", "TypeScript", "PostgreSQL", "Redis", "RabbitMQ", "Typesense", "AWS"],
   },
   {
     empresa: "Asiamerica",
