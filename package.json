@@ -1,0 +1,27 @@
+{
+  "name": "portafolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portafolio de Luis Corrales",
+  "author": "Luis Corrales",
+  "homepage": "https://luiscorrales.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lewis19K/Portafolio.git"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.1",
+    "astro": "^7.5.8",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^5.9.3"
+  }
+}

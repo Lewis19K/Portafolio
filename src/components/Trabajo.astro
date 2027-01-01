@@ -1,0 +1,16 @@
+---
+import type { Trabajo } from "../data/contenido";
+type Props = Trabajo;
+const { empresa, cargo, periodo, resumen, puntos, tecnologias } = Astro.props;
+---
+
+<li class="trabajo">
+  <p class="trabajo__periodo">{periodo}</p>
+  <div>
+    <h3>{empresa}</h3>
+    <p class="trabajo__cargo">{cargo}</p>
+    <p class="trabajo__resumen">{resumen}</p>
+    {puntos.length > 0 && <ul class="trabajo__puntos">{puntos.map((p) => <li>{p}</li>)}</ul>}
+    <p class="tecnologias">{tecnologias.join(", ")}</p>
+  </div>
+</li>

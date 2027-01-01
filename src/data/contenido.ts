@@ -1,0 +1,110 @@
+// Todos los textos del sitio. Para actualizar el portafolio, basta con editar este archivo.
+
+export const perfil = {
+  nombre: "Luis Corrales",
+  rol: "Desarrollador Full Stack",
+  titular: "Desarrollo plataformas web de punta\u00a0a\u00a0punta, del modelo de datos a la interfaz.",
+  intro:
+    "Soy Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María. Hoy trabajo en Capitalizarme, en una plataforma inmobiliaria compuesta por varios servicios, principalmente con Python, Django, React y Next.js.",
+  lugar: "Santiago, Chile",
+  correo: "luis.corrales@sansano.usm.cl",
+  linkedin: "https://www.linkedin.com/in/luiscorralesp/",
+  github: "https://github.com/Lewis19K",
+  cv: "assets/CV.pdf",
+};
+
+export interface Trabajo {
+  empresa: string;
+  cargo: string;
+  periodo: string;
+  resumen: string;
+  puntos: string[];
+  tecnologias: string[];
+}
+
+export const experiencia: Trabajo[] = [
+  {
+    empresa: "Capitalizarme",
+    cargo: "Desarrollador Full Stack",
+    periodo: "Sept. 2026 – hoy",
+    resumen:
+      "Plataforma inmobiliaria (proptech) que conecta inmobiliarias, brokers e inversionistas, sobre una arquitectura de servicios: API central, CMS, portales web y funciones serverless.",
+    puntos: [
+      "Diseño e implementación de funcionalidades completas, desde el modelo de datos y las APIs REST en Django hasta las interfaces en Next.js: cotizador, condiciones de pago, solicitud de visitas y avance de obra.",
+      "Integración entre servicios mediante eventos con RabbitMQ y AWS Lambda, cuidando la compatibilidad de los contratos y el orden de despliegue.",
+      "Optimización de consultas, índices en PostgreSQL y caché en Redis, además de la indexación del buscador de proyectos en Typesense.",
+      "Mejora de la experiencia de uso en los portales de brokers e inmobiliarias: listados, filtros, accesibilidad y diseño adaptable a móvil.",
+      "Trabajo con Kanban, revisión de código, pruebas automatizadas e integración continua, junto a operaciones, producto y diseño.",
+    ],
+    tecnologias: ["Python", "Django", "PostgreSQL", "Redis", "RabbitMQ", "Typesense", "Next.js", "React", "TypeScript", "AWS Lambda"],
+  },
+  {
+    empresa: "Asiamerica",
+    cargo: "Ingeniero Full Stack",
+    periodo: "Jul. 2025 – Sept. 2026",
+    resumen: "ERP interno de retail, con una base de código de más de 180 mil líneas y operación 24/7.",
+    puntos: [
+      "Evolución de la arquitectura backend y diseño de sistemas de procesamiento asíncrono con Django, Celery y Redis.",
+      "Integraciones con más de 10 APIs de e-commerce y marketplaces para automatizar la sincronización de pedidos y stock.",
+      "Mejoras de infraestructura en AWS: EC2, workers en segundo plano y pipelines de despliegue.",
+      "Refactorización de módulos heredados hacia un monolito modular, con documentación técnica y revisión de código.",
+    ],
+    tecnologias: ["Python", "Django", "Celery", "Redis", "PostgreSQL", "Angular", "TypeScript", "AWS", "Docker", "GitLab CI/CD"],
+  },
+  {
+    empresa: "Abstract Digital",
+    cargo: "Software Developer Intern",
+    periodo: "Ene. 2023 – Mar. 2023",
+    resumen:
+      "Herramientas internas y scripts de automatización en Unity para agilizar la creación de assets, en un equipo con Scrum y Kanban.",
+    puntos: [],
+    tecnologias: ["Unity", "C#", "Editor Scripting", "GitLab"],
+  },
+  {
+    empresa: "Loquace",
+    cargo: "Desarrollador Full Stack",
+    periodo: "Mar. 2022 – Dic. 2022",
+    resumen:
+      "Simulación de realidad virtual para entrenar habilidades comunicacionales: lógica en Unity, interacción por voz con IBM Watson, datos en Firestore y un dashboard web de métricas.",
+    puntos: [],
+    tecnologias: ["Unity", "C#", "IBM Watson", "Firestore", "Angular"],
+  },
+  {
+    empresa: "Empresas Melón",
+    cargo: "Practicante de procesos TI",
+    periodo: "Ene. 2021 – Abr. 2021",
+    resumen:
+      "Levantamiento y modelado de procesos de negocio para la implementación del ERP SAP, y traducción de necesidades de distintas áreas a especificaciones técnicas.",
+    puntos: [],
+    tecnologias: ["BPMN", "Bizagi Modeler"],
+  },
+];
+
+// De lo que ve el usuario hacia abajo.
+export const capas = [
+  { nombre: "Interfaz", tecnologias: "React, Next.js, TypeScript, Angular, Tailwind CSS", donde: "Capitalizarme, Asiamerica, Iglesia Bautista El Salvador" },
+  { nombre: "APIs y servicios", tecnologias: "Python, Django, Django REST Framework", donde: "Capitalizarme, Asiamerica" },
+  { nombre: "Eventos y tareas", tecnologias: "RabbitMQ, Celery, AWS Lambda", donde: "Capitalizarme, Asiamerica" },
+  { nombre: "Datos y búsqueda", tecnologias: "PostgreSQL, Redis, Typesense, Firestore", donde: "Capitalizarme, Asiamerica, Loquace" },
+  { nombre: "Infraestructura y calidad", tecnologias: "AWS, Docker, GitHub Actions, GitLab CI/CD, Selenium", donde: "Capitalizarme, Asiamerica" },
+];
+
+export const ia = {
+  intro:
+    "La IA es parte de mi forma de desarrollar. Diseño el entorno en que trabajan los agentes y decido qué entra al código.",
+  practicas: [
+    { titulo: "Orquestación", texto: "Coordino varios agentes de Claude Code en paralelo con Herdr, cada uno en su copia del repositorio y con un encargo acotado." },
+    { titulo: "Harness", texto: "Ajusto contexto, herramientas, permisos y hooks, y mido si cada cambio realmente mejora el resultado." },
+    { titulo: "Skills y subagentes", texto: "Convierto el conocimiento de cada proyecto en skills reutilizables y en agentes de revisión, pruebas y migraciones." },
+    { titulo: "Verificación", texto: "Pruebas, revisión de código y mi aprobación antes de integrar cualquier cambio." },
+  ],
+};
+
+export const educacion = [
+  { titulo: "Ingeniería Civil en Informática", lugar: "Universidad Técnica Federico Santa María", periodo: "2018 – 2024, titulado" },
+  { titulo: "Enseñanza Media", lugar: "Instituto Nacional General José Miguel Carrera", periodo: "2012 – 2017" },
+];
+
+export const certificaciones = [
+  { titulo: "Meta Front-End Developer", lugar: "Meta", periodo: "Marzo de 2025" },
+];
