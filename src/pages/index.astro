@@ -1,0 +1,214 @@
+---
+import { Image } from "astro:assets";
+import "@fontsource-variable/instrument-sans";
+import "../styles/global.css";
+import Trabajo from "../components/Trabajo.astro";
+import Estudios from "../components/Estudios.astro";
+import { perfil, experiencia, capas, ia, educacion, certificaciones } from "../data/contenido";
+import luis from "../images/luis.jpg";
+import iglesia from "../images/iglesia.jpg";
+import arsis from "../images/arsis.png";
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const titulo = `${perfil.nombre} | ${perfil.rol}`;
+const descripcion =
+  "Portafolio de Luis Corrales, desarrollador full stack en Santiago de Chile. Python, Django, React, Next.js, AWS e ingeniería de IA.";
+const sitio = new URL("/", Astro.site).href;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={sitio} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:url" content={sitio} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:image" content={`${sitio}assets/compartir.jpg`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>
+      // Antes de pintar, para que no parpadee el tema equivocado.
+      try {
+        const tema = localStorage.getItem("tema");
+        if (tema) document.documentElement.dataset.tema = tema;
+      } catch {}
+    </script>
+  </head>
+
+  <body id="inicio">
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+      <div class="ancho cabecera__fila">
+        <a class="cabecera__nombre" href="#inicio">{perfil.nombre}</a>
+        <nav aria-label="Secciones">
+          <a href="#experiencia">Experiencia</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#tecnologias">Tecnologías</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <button class="tema" type="button" aria-label="Cambiar entre modo claro y oscuro">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M12 3.75a8.25 8.25 0 0 1 0 16.5z" fill="currentColor"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="ancho portada">
+        <div class="portada__texto">
+          <h1>{perfil.titular}</h1>
+          <p class="portada__intro">{perfil.intro}</p>
+          <div class="acciones">
+            <a class="boton" href={`${base}${perfil.cv}`} target="_blank">Ver currículum</a>
+            <a class="enlace" href={`mailto:${perfil.correo}`}>Escríbeme</a>
+          </div>
+        </div>
+        <figure class="portada__foto">
+          <Image src={luis} alt="Retrato de Luis Corrales" widths={[360, 540, 900]} sizes="(max-width: 800px) 60vw, 360px" loading="eager" fetchpriority="high" />
+          <figcaption>{perfil.rol}<br /><span class="suave">{perfil.lugar}</span></figcaption>
+        </figure>
+      </section>
+
+      <section id="experiencia" class="ancho seccion">
+        <h2>Experiencia</h2>
+        <ol class="trabajos">
+          {experiencia.map((t) => <Trabajo {...t} />)}
+        </ol>
+      </section>
+
+      <section id="proyectos" class="ancho seccion">
+        <h2>Proyectos</h2>
+        <div class="proyectos">
+          <article class="proyecto proyecto--principal">
+            <a class="proyecto__imagen" href="https://iglesiabautistaelsalvador.cl" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+              <Image src={iglesia} alt="" widths={[480, 800, 1200, 1600]} sizes="(max-width: 800px) 100vw, 680px" />
+            </a>
+            <div>
+              <h3>Iglesia Bautista El Salvador</h3>
+              <p>
+                Sitio institucional, desde el diseño en Figma hasta el despliegue. La iglesia edita los contenidos en un panel de
+                Sanity, sin tocar código, y parte del sitio mantiene una copia local por si el panel no responde.
+              </p>
+              <p class="tecnologias">React 19, Vite, Sanity, Figma, Netlify</p>
+              <p class="proyecto__enlaces"><a class="enlace" href="https://iglesiabautistaelsalvador.cl" target="_blank" rel="noreferrer">Ver el sitio</a></p>
+            </div>
+          </article>
+
+          <article class="proyecto">
+            <div class="proyecto__imagen">
+              <video src={`${base}assets/herramienta-unity.mp4`} poster={`${base}assets/herramienta-unity.jpg`} width="1280" height="720" aria-label="Demostración de la herramienta en el editor de Unity" autoplay muted loop playsinline></video>
+            </div>
+            <h3>Herramientas para Unity</h3>
+            <p>
+              Mi memoria de título: extensiones del editor que aceleran la creación de objetos, assets y niveles en videojuegos de
+              tipo crafting.
+            </p>
+            <p class="tecnologias">Unity, C#, Editor Scripting</p>
+            <p class="proyecto__enlaces">
+              <a class="enlace" href={`${base}assets/memoria.pdf`} target="_blank">Leer la memoria</a>
+              <a class="enlace" href={`${base}assets/presentacion_defensa.pdf`} target="_blank">Ver la presentación</a>
+            </p>
+          </article>
+
+          <article class="proyecto">
+            <div class="proyecto__imagen proyecto__imagen--logo">
+              <Image src={arsis} alt="Logo de Arsis" width={480} />
+            </div>
+            <h3>Arsis</h3>
+            <p>
+              Simulación de realidad virtual para entrenar habilidades comunicacionales conversando con personajes por voz.
+              Presentada en la Feria de Software USM 2022.
+            </p>
+            <p class="tecnologias">Unity, C#, IBM Watson, Firebase, Blender</p>
+            <p class="proyecto__enlaces">
+              <a class="enlace" href="https://youtu.be/ALqF5YK3CpU" target="_blank" rel="noreferrer">Ver el video</a>
+              <a class="enlace" href="https://arsis.feriadesoftware.cl/index.html" target="_blank" rel="noreferrer">Ver el sitio</a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tecnologias" class="ancho seccion">
+        <h2>Tecnologías</h2>
+        <p class="seccion__intro">Ordenadas como un sistema, desde lo que ve el usuario hacia abajo.</p>
+        <dl class="capas">
+          {capas.map((c) => (
+            <div class="capa">
+              <dt>{c.nombre}</dt>
+              <dd>{c.tecnologias}</dd>
+              <dd class="suave">{c.donde}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section id="ia" class="ia">
+        <div class="ancho">
+          <h2>Ingeniería de IA</h2>
+          <p class="ia__intro">{ia.intro}</p>
+          <ul class="ia__practicas">
+            {ia.practicas.map((p) => (
+              <li>
+                <h3>{p.titulo}</h3>
+                <p>{p.texto}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section id="educacion" class="ancho seccion formacion">
+        <div>
+          <h2>Educación</h2>
+          <Estudios items={educacion} />
+        </div>
+        <div>
+          <h2>Certificaciones</h2>
+          <Estudios items={certificaciones} />
+        </div>
+      </section>
+
+      <section id="contacto" class="ancho seccion contacto">
+        <h2>Conversemos</h2>
+        <p>Si tienes un proyecto o una oportunidad en mente, escríbeme.</p>
+        <a class="contacto__correo" href={`mailto:${perfil.correo}`}>{perfil.correo}</a>
+        <p class="contacto__redes">
+          <a class="enlace" href={perfil.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="enlace" href={perfil.github} target="_blank" rel="noreferrer">GitHub</a>
+          <a class="enlace" href={`${base}${perfil.cv}`} target="_blank">Currículum</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="ancho pie suave">© {new Date().getFullYear()} {perfil.nombre}</footer>
+
+    <script>
+      const raiz = document.documentElement;
+      document.querySelector(".tema")?.addEventListener("click", () => {
+        const actual = raiz.dataset.tema ?? (matchMedia("(prefers-color-scheme: dark)").matches ? "oscuro" : "claro");
+        raiz.dataset.tema = actual === "oscuro" ? "claro" : "oscuro";
+        try {
+          localStorage.setItem("tema", raiz.dataset.tema);
+        } catch {}
+      });
+
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.querySelectorAll("video").forEach((v) => {
+          v.pause();
+          v.controls = true;
+        });
+      }
+    </script>
+  </body>
+</html>

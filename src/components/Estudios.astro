@@ -1,0 +1,16 @@
+---
+interface Props {
+  items: { titulo: string; lugar: string; periodo: string }[];
+}
+const { items } = Astro.props;
+---
+
+<ul class="estudios">
+  {items.map((e) => (
+    <li>
+      <h3>{e.titulo}</h3>
+      <p>{e.lugar}</p>
+      <p class="suave">{e.periodo}</p>
+    </li>
+  ))}
+</ul>

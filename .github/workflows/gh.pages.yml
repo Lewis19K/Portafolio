@@ -19,13 +19,15 @@ jobs:
       - name: Setup Node.js environment
         uses: actions/setup-node@v2.1.2
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Install project dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build project
         run: npm run build
+        env:
+          BASE_PATH: /Portafolio
 
       - name: Deploy to Github Pages
         # En los PR solo se compila; se publica al llegar a main
@@ -34,4 +36,4 @@ jobs:
 
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist  # Parcel construye en la carpeta 'dist'
+          publish_dir: ./dist
